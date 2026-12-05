@@ -1,0 +1,30 @@
+{
+  "name": "@telephort/typescript-sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for Telephort REST APIs and WebRTC automation data streams",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "smoke:launch-app": "yarn build && node dist/scripts/connect-launch-app.js"
+  },
+  "peerDependencies": {
+    "@roamhq/wrtc": "^0.8.0",
+    "ws": "^8.18.0"
+  },
+  "peerDependenciesMeta": {
+    "@roamhq/wrtc": {
+      "optional": true
+    },
+    "ws": {
+      "optional": true
+    }
+  }
+}

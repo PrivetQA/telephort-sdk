@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telephort-sdk"
+version = "0.1.0"
+description = "Python SDK for Telephort REST APIs and WebRTC automation data streams"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "UNLICENSED" }
+authors = [{ name = "Telephort" }]
+dependencies = []
+
+[project.optional-dependencies]
+webrtc = [
+  "aiortc>=1.9.0",
+  "websockets>=12.0"
+]
+
+[tool.setuptools.packages.find]
+include = ["telephort_sdk*"]
